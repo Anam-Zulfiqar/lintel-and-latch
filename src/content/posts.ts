@@ -8,8 +8,6 @@ export type Post = {
   date: string;
   category: string;
   excerpt: string;
-  image: string;
-  imageAlt: string;
   intro: string;
   blocks: Block[];
   service: string;
@@ -25,8 +23,6 @@ export const posts: Post[] = [
     date: "2026-12-22",
     category: "Roofs",
     excerpt: "Twenty minutes on the roof before the wet season can save a stained ceiling later.",
-    image: "/images/waterproofing-seepage.svg",
-    imageAlt: "Illustration of rain running off a flat roof towards a clear outlet",
     service: "waterproofing-seepage",
     intro: "Heavy rain tests a flat roof in ways the rest of the year does not. The best time to find a weak spot is on a dry morning, weeks before the first downpour. Go up only if there is safe access and a parapet, and never during rain or lightning.",
     blocks: [
@@ -46,8 +42,6 @@ export const posts: Post[] = [
     date: "2026-12-15",
     category: "Cooling",
     excerpt: "Some cooling faults are settings or dust. Here is what you can safely check yourself.",
-    image: "/images/ac-servicing.svg",
-    imageAlt: "Illustration of a split air conditioner with its filter panel over a window",
     service: "ac-servicing",
     intro: "Before assuming the gas has gone, rule out the simple causes. None of these checks needs tools, and none should involve opening electrical covers.",
     blocks: [
@@ -68,8 +62,6 @@ export const posts: Post[] = [
     date: "2026-12-08",
     category: "Damp",
     excerpt: "Where the patch sits and when it grows tells you more than how it looks.",
-    image: "/images/damp.svg",
-    imageAlt: "Illustration of a wall with a spreading damp patch below a window",
     service: "waterproofing-seepage",
     intro: "Different sources of water can leave very similar marks. Keeping notes for a week or two, with dated photos, gives whoever inspects the wall something better than a guess.",
     blocks: [
@@ -89,8 +81,6 @@ export const posts: Post[] = [
     date: "2026-12-01",
     category: "Winter",
     excerpt: "A water heater that has sat idle deserves a careful look before its first cold morning.",
-    image: "/images/water-heater.svg",
-    imageAlt: "Illustration of a water heater with its flue venting outdoors",
     service: "plumbing",
     intro: "Water heaters combine water with gas or electricity, so this is one job where caution beats improvisation.",
     blocks: [
@@ -110,8 +100,6 @@ export const posts: Post[] = [
     date: "2026-11-24",
     category: "Painting",
     excerpt: "A fresh coat over a failing one usually buys a few months, not years.",
-    image: "/images/house-painting.svg",
-    imageAlt: "Illustration of a partly painted wall with a ladder",
     service: "house-painting",
     intro: "Peeling is paint losing its grip. The useful question is what came between the coating and the wall.",
     blocks: [

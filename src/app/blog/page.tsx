@@ -1,4 +1,5 @@
 import { posts } from "@/content/posts";
+import { photos } from "@/config/images";
 import { pageMeta } from "@/lib/seo";
 import { PageHead } from "@/components/ui";
 import { PostCard } from "@/components/PostCard";
@@ -7,7 +8,7 @@ export const metadata = pageMeta({
   title: "Home Maintenance Guides for Homeowners",
   description: "Practical guides on roofs before heavy rain, AC faults, damp walls, water heater safety and repainting.",
   path: "/blog",
-  og: "blog",
+  photo: photos.staircase,
   keywords: ["home maintenance tips"],
 });
 

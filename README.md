@@ -37,10 +37,9 @@ npm run typecheck
 | Services, areas, articles | `src/content/` |
 | Colours, type, layout | `src/app/globals.css` (tokens in `@theme`) |
 | Animations | `src/components/Motion.tsx` and the keyframes in `globals.css` |
-| Artwork | `scripts/make-art.py`, then `npm run art` |
-| Social images (after changing titles or art) | `npm run og` (needs Python with Playwright and Chromium) |
+| Photographs (also used for social sharing) | `src/config/images.ts`, `docs/PHOTO-CREDITS.md` |
 
-Changing the business name also means editing the text in `src/content/`, the page titles in `src/app/`, `scripts/make-og.py` and `scripts/keyword-map.mjs`. Search the project for `Lintel`.
+Changing the business name also means editing the text in `src/content/`, the page titles in `src/app/` and `scripts/keyword-map.mjs`. Search the project for `Lintel`.
 
 ## Environment variables
 
@@ -56,7 +55,7 @@ The browser and `/api/inquiry` share one validator (`src/lib/validate.ts`). A hi
 
 ## Animation and accessibility
 
-Preloader (once per session), hero entrance, line reveals, image clip reveals, parallax, curtain page transition, magnetic buttons (mouse only), the scroll-driven house drawing, counters, a manual slider and a footer reveal. Reduced-motion settings turn the effects off. Content stays readable if scroll animations do not run.
+Preloader (once per session), hero entrance, line reveals, image clip reveals, parallax, curtain page transition, magnetic buttons (mouse only), scroll-driven service photography, counters, a manual slider and a footer reveal. Reduced-motion settings turn the effects off. Content stays readable if scroll animations do not run.
 
 ## Known limits
 
@@ -64,7 +63,7 @@ Preloader (once per session), hero entrance, line reveals, image clip reveals, p
 * "City centre", "Northside", "Riverside" and "Outer suburbs" are placeholder zones.
 * The demo phone number uses the US fictional 555-01XX range.
 
-* Imagery is original vector illustration, not photography. A real business should add its own photos of its own work.
+* Photography is stock (Unsplash, hotlinked) plus three owner-supplied pictures. Confirm rights to the latter, and use photos of real work for a real business.
 * The testimonial slider shows service commitments because there are no genuine reviews. Add real ones to `site.testimonials`.
 * The commitments, FAQ answers and process describe an imagined business. A real operator must confirm each one is true.
 * Keywords have not been validated against search data.

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { areas, getArea } from "@/content/areas";
 import { getService } from "@/content/services";
+import { photos } from "@/config/images";
 import { pageMeta } from "@/lib/seo";
 import { PageHead } from "@/components/ui";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -12,7 +13,7 @@ export const generateStaticParams = () => areas.map((a) => ({ slug: a.slug }));
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const a = getArea((await params).slug);
   if (!a) return {};
-  return pageMeta({ title: a.title, description: a.metaDescription, path: `/service-areas/${a.slug}`, og: "service-areas", keywords: [a.keyword] });
+  return pageMeta({ title: a.title, description: a.metaDescription, path: `/service-areas/${a.slug}`, photo: photos.exterior, keywords: [a.keyword] });
 }
 
 export default async function AreaPage({ params }: { params: Promise<{ slug: string }> }) {

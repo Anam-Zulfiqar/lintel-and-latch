@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { areas } from "@/content/areas";
+import { photos } from "@/config/images";
 import { pageMeta } from "@/lib/seo";
 import { Art, PageHead } from "@/components/ui";
 
@@ -7,7 +8,7 @@ export const metadata = pageMeta({
   title: "Service Areas and Neighbourhoods",
   description: "Lintel & Latch covers the city centre, north side, riverside and outer suburbs. Find notes for your part of town.",
   path: "/service-areas",
-  og: "service-areas",
+  photo: photos.exterior,
   keywords: ["home services in my area", "local home maintenance"],
 });
 
@@ -26,7 +27,7 @@ export default function Areas() {
         </div>
         <p className="mt-10">Not listed? <Link className="link" href="/contact">Ask whether we can attend</Link>.</p>
       </section>
-      <Art src="/images/hero.svg" alt="Illustration of a house with green hills behind it" className="banner" parallax />
+      <Art photo={photos.exterior} className="banner" parallax />
     </>
   );
 }

@@ -8,15 +8,13 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "art": "python3 scripts/make-art.py",
-    "keywords": "node --experimental-strip-types scripts/keyword-map.mjs",
-    "og": "python3 scripts/make-og.py"
+    "keywords": "node --experimental-strip-types scripts/keyword-map.mjs"
   },
   "engines": {
     "node": ">=20.9"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
     "@fontsource-variable/newsreader": "^6.0.0",
     "@gsap/react": "^2.1.2",
     "gsap": "^3.15.1",

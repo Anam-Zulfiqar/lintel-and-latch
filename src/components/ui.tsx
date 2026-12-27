@@ -2,15 +2,16 @@ import Link from "next/link";
 import Image from "next/image";
 import { Plus } from "lucide-react";
 import { breadcrumbSchema } from "@/lib/seo";
+import type { Photo } from "@/config/images";
 
 export function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
 }
 
-export function Art({ src, alt, className = "", parallax = false, mask = true, priority = false, sizes = "(min-width: 900px) 50vw, 100vw" }: { src: string; alt: string; className?: string; parallax?: boolean; mask?: boolean; priority?: boolean; sizes?: string }) {
+export function Art({ photo, className = "", parallax = false, mask = true, priority = false, sizes = "(min-width: 900px) 50vw, 100vw" }: { photo: Photo; className?: string; parallax?: boolean; mask?: boolean; priority?: boolean; sizes?: string }) {
   return (
     <div className={`art ${className}`} {...(mask ? { "data-mask": true } : {})}>
-      <Image src={src} alt={alt} fill sizes={sizes} priority={priority} unoptimized {...(parallax ? { "data-parallax": true } : {})} />
+      <Image src={photo.src} alt={photo.alt} fill sizes={sizes} priority={priority} {...(parallax ? { "data-parallax": true } : {})} />
     </div>
   );
 }

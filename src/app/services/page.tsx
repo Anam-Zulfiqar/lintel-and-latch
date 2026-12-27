@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { services } from "@/content/services";
+import { photos } from "@/config/images";
 import { pageMeta } from "@/lib/seo";
 import { Art, PageHead } from "@/components/ui";
 
@@ -7,7 +8,7 @@ export const metadata = pageMeta({
   title: "Home Maintenance and Repair Services",
   description: "Six home services: AC, plumbing, electrical work, painting, deep cleaning and seepage treatment. Compare and request a quote.",
   path: "/services",
-  og: "services",
+  photo: photos.livingRoom,
   keywords: ["home maintenance services", "handyman services"],
 });
 
@@ -25,7 +26,7 @@ export default function Services() {
           ))}
         </div>
       </section>
-      <Art src="/images/deep-cleaning.svg" alt="Illustration of a sunlit living room with a sofa, rug and arched window" className="banner" parallax />
+      <Art photo={photos.livingRoom} className="banner" parallax />
     </>
   );
 }

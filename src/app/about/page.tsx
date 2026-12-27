@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { site } from "@/config/site";
+import { photos } from "@/config/images";
 import { pageMeta } from "@/lib/seo";
 import { Art, PageHead } from "@/components/ui";
 
@@ -7,7 +8,7 @@ export const metadata = pageMeta({
   title: "About Our Home Maintenance Approach",
   description: "How Lintel & Latch approaches home maintenance: diagnosis first, written quotes, approval for changes and honest limits.",
   path: "/about",
-  og: "about",
+  photo: photos.penthouse,
   keywords: ["home maintenance company"],
 });
 
@@ -16,7 +17,7 @@ export default function About() {
     <>
       <PageHead crumbs={[{ name: "About", path: "/about" }]} title="Look first, then quote" intro={`${site.name} is built around a plain idea: home repairs go better when the owner understands what is wrong before paying to fix it.`} />
       <section className="wrap sec !pt-4 split">
-        <Art src="/images/about.svg" alt="Illustration of an arched lattice screen lit from behind" className="aspect-[4/5]" parallax />
+        <Art photo={photos.penthouse} className="aspect-[4/5]" parallax />
         <div className="prose self-end">
           <h2>What that looks like</h2>
           <p>A damp wall gets traced to a source before it gets painted. An AC that will not cool gets its filters, coils and leaks checked before anyone mentions gas. A tripping breaker is treated as a warning to follow, not a part to upsize.</p>

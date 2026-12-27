@@ -3,6 +3,7 @@ import { site, whatsappLink } from "@/config/site";
 import { services } from "@/content/services";
 import { areas } from "@/content/areas";
 import { posts } from "@/content/posts";
+import { photos } from "@/config/images";
 import { pageMeta } from "@/lib/seo";
 import { Art, Faqs, JsonLd } from "@/components/ui";
 import { faqSchema } from "@/lib/seo";
@@ -28,27 +29,27 @@ const faqs = [
 export default function Home() {
   return (
     <>
-      <div className="hero wrap">
-        <h1 className="display h-hero">
-          <span className="line"><span>Care for</span></span>{" "}
-          <span className="line"><span>the home</span></span>{" "}
-          <span className="line"><span>you live in.</span></span>
-        </h1>
-        <Art src="/images/hero.svg" alt="Illustration of a two-storey house with arched windows below green hills at dusk" className="hero-art" mask={false} priority />
-        <div className="hero-copy">
-          <p className="lede">Cooling, plumbing, electrics, paint, cleaning and seepage, with a written quote before work starts.</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/contact#quote" className="btn btn-dark" data-magnetic>Request a quote</Link>
-            <a href={whatsappLink()} className="btn btn-line" data-magnetic>Message on WhatsApp</a>
+      <div className="hero">
+        <Art photo={photos.hero} className="hero-photo" mask={false} priority sizes="100vw" />
+        <div className="wrap hero-inner">
+          <h1 className="display h-hero">
+            <span className="line"><span>Care for the home</span></span>{" "}
+            <span className="line"><span>you live in.</span></span>
+          </h1>
+          <div className="hero-copy">
+            <p className="lede">Cooling, plumbing, electrics, paint, cleaning and damp treatment, with a written quote before work starts.</p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/contact#quote" className="btn btn-accent" data-magnetic>Request a quote</Link>
+              <a href={whatsappLink()} className="btn btn-line" data-magnetic>Message on WhatsApp</a>
+            </div>
           </div>
         </div>
-        <p className="hero-note">{site.hours.display}.<br /><a className="link" href={`tel:${site.phone.tel}`}>{site.phone.display}</a></p>
       </div>
 
       <section className="sec wrap">
         <p className="statement max-w-[24ch]" data-split>Summer strains the cooling. Heavy rain finds the roof. Winter wakes the water heater. Every house has a calendar of its own.</p>
         <div className="split mt-14">
-          <Art src="/images/waterproofing-seepage.svg" alt="Illustration of heavy rain falling on a flat rooftop with a water tank" className="aspect-[4/3]" parallax />
+          <Art photo={photos.hallway} className="aspect-[4/3]" parallax />
           <div className="self-end">
             <p className="lede">We would rather look before we quote, explain what we found and leave you a note of what was done.</p>
             <p className="mt-5"><Link className="link" href="/about">How we work and why</Link></p>
@@ -59,7 +60,7 @@ export default function Home() {
       <section className="dark sec !pb-10" aria-labelledby="services-h">
         <div className="wrap">
           <h2 id="services-h" className="display h-sec max-w-[13ch]" data-split>One house, six kinds of trouble</h2>
-          <p className="lede mt-5">Scroll through the rooms, or <Link className="link" href="/services">see all services</Link>.</p>
+          <p className="lede mt-5">Scroll through the work, or <Link className="link" href="/services">see all services</Link>.</p>
           <HouseExplorer />
         </div>
       </section>
@@ -69,7 +70,7 @@ export default function Home() {
         <dl className="figures">
           {[
             [services.length, "services, from roof to water tank"],
-            [areas.length, "area groups across the city and its societies"],
+            [areas.length, "neighbourhood zones across town"],
             [1, "written quote to approve before work starts"],
             [0, "extra jobs carried out without your agreement"],
           ].map(([n, label]) => (
@@ -84,7 +85,7 @@ export default function Home() {
       <section className="wrap sec !pt-0 split" aria-labelledby="process-h">
         <div>
           <h2 id="process-h" className="display h-sec" data-split>How a job runs</h2>
-          <Art src="/images/about.svg" alt="Illustration of warm light through a carved lattice screen" className="mt-10 aspect-[4/5] max-md:hidden" parallax />
+          <Art photo={photos.staircase} className="mt-10 aspect-[4/5] max-md:hidden" parallax />
         </div>
         <ol className="steps">
           <li><div><h3>Tell us what you see</h3><p>A call, a message or the form. Your neighbourhood, the problem and a photo if you have one.</p></div></li>

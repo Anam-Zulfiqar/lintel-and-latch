@@ -15,12 +15,13 @@ export const metadata: Metadata = {
   applicationName: site.name,
   robots: site.allowIndexing ? { index: true, follow: true } : { index: false, follow: false },
 };
-export const viewport: Viewport = { themeColor: "#12342b" };
+export const viewport: Viewport = { themeColor: "#1d211f" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth">
       <body>
+        <link rel="preconnect" href="https://images.unsplash.com" />
         <Preloader />
         <a href="#main" className="skip">Skip to content</a>
         <Header />

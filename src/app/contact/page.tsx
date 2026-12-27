@@ -1,4 +1,5 @@
 import { site, whatsappLink } from "@/config/site";
+import { photos } from "@/config/images";
 import { businessId, absoluteUrl, pageMeta } from "@/lib/seo";
 import { JsonLd, PageHead } from "@/components/ui";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -7,7 +8,7 @@ export const metadata = pageMeta({
   title: "Contact Us for a Home Service Quote",
   description: "Request a home service quote by form, phone or WhatsApp. Open Monday to Saturday, 9am to 7pm.",
   path: "/contact",
-  og: "contact",
+  photo: photos.hallway,
   keywords: ["home services quote"],
 });
 
@@ -26,7 +27,7 @@ export default function Contact() {
               <div><dt className="opacity-70">Office</dt><dd>{site.address.street}, {site.address.city} {site.address.postalCode}</dd></div>
               <div><dt className="opacity-70">Hours</dt><dd>{site.hours.display}</dd></div>
             </dl>
-            <p className="mt-10 max-w-[34ch] border-t border-lime/25 pt-5">For a gas smell, fire or live electrical danger, do not wait for a form reply. Get out safely and contact the emergency service or utility.</p>
+            <p className="mt-10 max-w-[34ch] border-t border-paper/25 pt-5">For a gas smell, fire or live electrical danger, do not wait for a form reply. Get out safely and contact the emergency service or utility.</p>
           </div>
           <QuoteForm />
         </div>

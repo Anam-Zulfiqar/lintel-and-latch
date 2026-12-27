@@ -14,7 +14,6 @@ export type Service = {
   note: { title: string; body: string };
   faqs: Faq[];
   related: string[];
-  imageAlt: string;
 };
 
 export const services: Service[] = [
@@ -56,7 +55,6 @@ export const services: Service[] = [
       { q: "Can you move an AC to another room?", a: "Yes. The quote depends on pipe length, wall type, drainage route and whether the electrical circuit at the new position can carry the load." },
     ],
     related: ["ac-not-cooling-checks", "water-heater-safety-before-winter"],
-    imageAlt: "Illustration of a split air conditioner above a shaded window in a bedroom",
   },
   {
     slug: "plumbing",
@@ -96,7 +94,6 @@ export const services: Service[] = [
       { q: "What should I do while waiting for a burst pipe visit?", a: "Close the main valve or the outlet from the water tank, switch off any water pump and keep water away from sockets and extension leads." },
     ],
     related: ["damp-walls-seepage-leak-condensation", "water-heater-safety-before-winter"],
-    imageAlt: "Illustration of a rooftop water tank and pipes running down to a tiled bathroom",
   },
   {
     slug: "electrician",
@@ -136,12 +133,11 @@ export const services: Service[] = [
       { q: "Do you install solar panels?", a: "No. We handle household wiring, including circuits that a solar installer may ask you to prepare." },
     ],
     related: ["ac-not-cooling-checks", "roof-checklist-before-heavy-rain"],
-    imageAlt: "Illustration of a home distribution board with labelled breakers beside pendant lights",
   },
   {
     slug: "house-painting",
     name: "House painting",
-    room: "Drawing room",
+    room: "Living room",
     teaser: "Surface preparation first, then interior and exterior finishes.",
     h1: "House painting",
     title: "Interior & Exterior House Painting",
@@ -176,12 +172,11 @@ export const services: Service[] = [
       { q: "Do you supply the paint?", a: "Either way works. The quote states whether materials are included and names the products." },
     ],
     related: ["why-paint-peels", "damp-walls-seepage-leak-condensation"],
-    imageAlt: "Illustration of a half-painted drawing room wall with a ladder and roller",
   },
   {
     slug: "deep-cleaning",
     name: "Deep cleaning",
-    room: "Living floor",
+    room: "Whole home",
     teaser: "Move-in cleans, sofas and carpets, kitchens and water tanks.",
     h1: "Deep cleaning for your home",
     title: "Home Deep Cleaning Services",
@@ -216,7 +211,6 @@ export const services: Service[] = [
       { q: "How soon can we use a washed carpet?", a: "Only once it is fully dry. Drying time varies with pile thickness, weather and airflow, and is slower during the rainy season." },
     ],
     related: ["why-paint-peels", "roof-checklist-before-heavy-rain"],
-    imageAlt: "Illustration of a bright living room with a clean sofa, rug and arched window",
   },
   {
     slug: "waterproofing-seepage",
@@ -256,7 +250,6 @@ export const services: Service[] = [
       { q: "Does roof treatment also reduce heat?", a: "Some systems include a reflective or insulating layer that lowers heat gain on the top floor. The quote should say whether yours does." },
     ],
     related: ["roof-checklist-before-heavy-rain", "damp-walls-seepage-leak-condensation"],
-    imageAlt: "Illustration of heavy rain running off a sealed flat roof with the green hills behind",
   },
 ];
 

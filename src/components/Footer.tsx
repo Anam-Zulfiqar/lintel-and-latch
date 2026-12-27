@@ -42,7 +42,7 @@ export function Footer() {
         </div>
         <p className="wordmark" aria-hidden="true">{site.name}</p>
         <div className="footer-base">
-          <span>© {new Date().getFullYear()} {site.name}</span>
+          <span>© {new Date().getFullYear()} {site.name}. Some photography via <a className="underline" href="https://unsplash.com">Unsplash</a>.</span>
           {site.isDemo && <span>Demonstration website. The business and its contact details are fictional.</span>}
         </div>
       </div>

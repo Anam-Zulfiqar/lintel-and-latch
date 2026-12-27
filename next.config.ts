@@ -7,6 +7,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (vercelDomain ? `https://${v
 const config: NextConfig = {
   env: { NEXT_PUBLIC_SITE_URL: siteUrl },
   poweredByHeader: false,
+  images: { loader: "custom", loaderFile: "./src/lib/image-loader.ts" },
   reactStrictMode: true,
   async headers() {
     return [{

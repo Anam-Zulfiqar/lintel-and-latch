@@ -20,7 +20,7 @@ export default function Privacy() {
           <h2>How it is used</h2>
           <p>To reply to your enquiry and arrange any work you ask for. It is not sold or used for advertising.</p>
           <h2>Who processes it</h2>
-          <p>The website host processes technical data such as IP address in its server logs. If an enquiry inbox is connected, the provider of that service receives the form contents.</p>
+          <p>The website host processes technical data such as IP address in its server logs. Some photographs load from Unsplash, which therefore receives your IP address and browser details. If an enquiry inbox is connected, the provider of that service receives the form contents.</p>
           <h2>Cookies and storage</h2>
           <p>This site sets no advertising or analytics cookies. It stores one value in your browser for the current session so the opening animation plays once.</p>
           <h2>WhatsApp, phone and email</h2>

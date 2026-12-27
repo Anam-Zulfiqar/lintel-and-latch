@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import { site } from "@/config/site";
+import { photos, socialImage, type Photo } from "@/config/images";
 import { areas } from "@/content/areas";
 
 export function pageMeta(o: {
   title: string;
   description: string;
   path: string;
-  og?: string;
+  photo?: Photo;
   keywords?: string[];
   type?: "website" | "article";
   publishedTime?: string;
 }): Metadata {
-  const image = `/og/${o.og ?? "default"}.png`;
+  const photo = o.photo ?? photos.hero;
+  const image = socialImage(photo);
   const full = o.title.includes(site.name) ? o.title : `${o.title} | ${site.name}`;
   return {
     title: { absolute: full },
@@ -25,7 +27,7 @@ export function pageMeta(o: {
       url: o.path,
       siteName: site.name,
       locale: site.locale,
-      images: [{ url: image, width: 1200, height: 630, alt: o.title }],
+      images: [{ url: image, width: 1200, height: 630, alt: photo.alt }],
       ...(o.publishedTime ? { publishedTime: o.publishedTime } : {}),
     },
     twitter: { card: "summary_large_image", title: full, description: o.description, images: [image] },
@@ -43,7 +45,7 @@ export function businessSchema() {
     name: site.name,
     description: `${site.description} Fictional business created for demonstration.`,
     url: site.url,
-    image: `${site.url}/og/default.png`,
+    image: socialImage(photos.hero),
     telephone: site.phone.tel,
     email: site.email,
     address: {

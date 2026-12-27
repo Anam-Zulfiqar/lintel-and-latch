@@ -7,6 +7,7 @@ import { getPost } from "@/content/posts";
 import { absoluteUrl, businessId, faqSchema, pageMeta } from "@/lib/seo";
 import { Art, Faqs, JsonLd, PageHead } from "@/components/ui";
 import { QuoteForm } from "@/components/QuoteForm";
+import { servicePhoto } from "@/config/images";
 import { ServiceIcon } from "@/components/icons";
 
 export const dynamicParams = false;
@@ -15,7 +16,7 @@ export const generateStaticParams = () => services.map((s) => ({ slug: s.slug })
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const s = getService((await params).slug);
   if (!s) return {};
-  return pageMeta({ title: s.title, description: s.metaDescription, path: `/services/${s.slug}`, og: s.slug, keywords: [s.keywords.primary, ...s.keywords.secondary] });
+  return pageMeta({ title: s.title, description: s.metaDescription, path: `/services/${s.slug}`, photo: servicePhoto[s.slug], keywords: [s.keywords.primary, ...s.keywords.secondary] });
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -30,7 +31,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <a href={whatsappLink(`Hello, I need help with ${s.name.toLowerCase()}.`)} className="btn btn-line" data-magnetic>Message on WhatsApp</a>
         </div>
       </PageHead>
-      <Art src={`/images/${s.slug}.svg`} alt={s.imageAlt} className="banner" parallax mask={false} priority sizes="100vw" />
+      <Art photo={servicePhoto[s.slug]} className="banner" parallax mask={false} priority sizes="100vw" />
 
       <section className="wrap sec split">
         <h2 className="display h-sec" data-split>When to call</h2>
@@ -41,11 +42,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <div className="wrap split">
           <div>
             <h2 className="display h-sec" data-split>What the work covers</h2>
-            <ServiceIcon slug={s.slug} className="mt-10 h-28 w-28 text-marigold" />
+            <ServiceIcon slug={s.slug} className="mt-8 h-14 w-14 text-accent-soft" />
           </div>
           <div>
             {s.includes.map((i) => (
-              <div key={i.title} className="border-t border-lime/25 py-6">
+              <div key={i.title} className="border-t border-paper/25 py-6">
                 <h3 className="mb-2 text-3xl">{i.title}</h3>
                 <p>{i.body}</p>
               </div>
