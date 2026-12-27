@@ -1,0 +1,36 @@
+{
+  "name": "lintel-and-latch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demonstration website for a fictional home services company",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "art": "python3 scripts/make-art.py",
+    "keywords": "node --experimental-strip-types scripts/keyword-map.mjs",
+    "og": "python3 scripts/make-og.py"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.0",
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}
