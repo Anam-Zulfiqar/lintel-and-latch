@@ -5,7 +5,7 @@ import { posts } from "@/content/posts";
 import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const fixed = ["/", "/about", "/services", "/service-areas", "/blog", "/contact", "/privacy-policy"];
+  const fixed = ["/", "/about", "/services", "/service-areas", "/blog", "/contact", "/privacy-policy", "/project"];
   return [
     ...fixed.map((p) => ({ url: absoluteUrl(p) })),
     ...services.map((s) => ({ url: absoluteUrl(`/services/${s.slug}`) })),

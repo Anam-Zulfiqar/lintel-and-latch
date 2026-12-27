@@ -1,9 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { site } from "@/config/site";
 import { posts, getPost } from "@/content/posts";
 import { getService } from "@/content/services";
-import { absoluteUrl, businessId, pageMeta } from "@/lib/seo";
+import { absoluteUrl, pageMeta } from "@/lib/seo";
 import { postPhoto, socialImage } from "@/config/images";
 import { Art, JsonLd, PageHead } from "@/components/ui";
 import { PostCard, formatDate } from "@/components/PostCard";
@@ -25,7 +24,7 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
   return (
     <article>
       <PageHead crumbs={[{ name: "Journal", path: "/blog" }, { name: p.title, path }]} title={p.title} intro={p.intro}>
-        <p className="italic">{p.category}. Published <time dateTime={p.date}>{formatDate(p.date)}</time> by the {site.name} team.</p>
+        <p className="italic">{p.category}. Published <time dateTime={p.date}>{formatDate(p.date)}</time>.</p>
       </PageHead>
       <Art photo={postPhoto[p.slug]} className="banner" parallax mask={false} priority sizes="100vw" />
       <div className="wrap sec split">
@@ -51,7 +50,7 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
         <h2 className="display h-sec mb-10">Keep reading</h2>
         <div className="journal">{posts.filter((x) => x.slug !== p.slug).slice(0, 2).map((x) => <PostCard key={x.slug} post={x} />)}</div>
       </section>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.metaDescription, datePublished: p.date, dateModified: p.date, image: socialImage(postPhoto[p.slug]), mainEntityOfPage: absoluteUrl(path), author: { "@id": businessId }, publisher: { "@id": businessId } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.metaDescription, datePublished: p.date, dateModified: p.date, image: socialImage(postPhoto[p.slug]), mainEntityOfPage: absoluteUrl(path) }} />
     </article>
   );
 }

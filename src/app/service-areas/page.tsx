@@ -5,8 +5,8 @@ import { pageMeta } from "@/lib/seo";
 import { Art, PageHead } from "@/components/ui";
 
 export const metadata = pageMeta({
-  title: "Service Areas and Neighbourhoods",
-  description: "Lintel & Latch covers the city centre, north side, riverside and outer suburbs. Find notes for your part of town.",
+  title: "Service Areas and Neighborhoods",
+  description: "Lintel & Latch covers the downtown, north side, riverside and outer suburbs. Find notes for your part of town.",
   path: "/service-areas",
   photo: photos.exterior,
   keywords: ["home services in my area", "local home maintenance"],
@@ -15,7 +15,7 @@ export const metadata = pageMeta({
 export default function Areas() {
   return (
     <>
-      <PageHead crumbs={[{ name: "Service areas", path: "/service-areas" }]} title="Neighbourhoods we serve" intro="Houses differ from one part of the city to another, and so does getting to them. Choose your area for what to check and tell us." />
+      <PageHead crumbs={[{ name: "Service areas", path: "/service-areas" }]} title="Neighborhoods we serve" intro="Houses differ from one part of the city to another, and so does getting to them. Choose your area for what to check and tell us." />
       <section className="wrap sec !pt-4">
         <div className="rows">
           {areas.map((a) => (

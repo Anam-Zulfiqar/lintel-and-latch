@@ -18,19 +18,12 @@ Add the variables with `npx vercel env add NEXT_PUBLIC_SITE_URL production`, the
 Vercel's free Hobby plan is for non-commercial use. A site that promotes services, including a portfolio piece used to win clients, may count as commercial. Check https://vercel.com/docs/limits/fair-use-guidelines and use Pro if in doubt.
 
 ## Other hosts
-Any Node host works: `npm ci && npm run build && npm start`. The site is not a pure static export because `/api/inquiry` runs on the server.
-
-## Connecting enquiries
-Set `INQUIRY_WEBHOOK_URL` to an endpoint that accepts JSON (an automation tool or your own API). Payload: `name, phone, service, area, details, receivedAt`. Send a test enquiry and confirm it arrives.
+Any Node host works: `npm ci && npm run build && npm start`. 
 
 ## After deploying
 - [ ] Open `/sitemap.xml` and `/robots.txt` and confirm they use your domain
-- [ ] View source on two pages: canonical and `og:image` use your domain
-- [ ] Submit the form on a phone
-- [ ] Tap Call and WhatsApp
+- [ ] Submit the form on a phone and confirm it says nothing was sent
+- [ ] Tap Call and WhatsApp and confirm the demonstration notice appears
 
-## Going live as a real business
-1. Replace everything in `src/config/site.ts` and set `isDemo: false`.
-2. Review all copy, the privacy policy and every promise on the site.
-3. Set `NEXT_PUBLIC_ALLOW_INDEXING=true` and redeploy.
-4. Verify the domain in Google Search Console, submit the sitemap and create a Google Business Profile.
+## Using it for a real client
+Replace the content and `src/config/site.ts`, set `isDemo: false`, build a form backend with spam protection, review the privacy policy and every claim, and add business structured data only with real details.

@@ -16,9 +16,9 @@ export type Post = {
 export const posts: Post[] = [
   {
     slug: "roof-checklist-before-heavy-rain",
-    title: "A roof checklist before the rainy season",
+    title: "A roof checklist before the storm season",
     metaTitle: "Roof Checklist Before Heavy Rain",
-    metaDescription: "Check outlets, slope, parapet joints and tank connections before the rains. A practical roof checklist for homeowners.",
+    metaDescription: "Check outlets, slope, parapet joints and tank connections before the storms. A practical roof checklist for homeowners.",
     keyword: "roof leak checklist",
     date: "2026-12-22",
     category: "Roofs",
@@ -43,7 +43,7 @@ export const posts: Post[] = [
     category: "Cooling",
     excerpt: "Some cooling faults are settings or dust. Here is what you can safely check yourself.",
     service: "ac-servicing",
-    intro: "Before assuming the gas has gone, rule out the simple causes. None of these checks needs tools, and none should involve opening electrical covers.",
+    intro: "Before assuming the refrigerant is low, rule out the simple causes. None of these checks needs tools, and none should involve opening electrical covers.",
     blocks: [
       { h: "1. Confirm the mode", p: ["Set the remote to cool, not fan or dry, with a temperature below that of the room. A child or a flat battery can change more than you expect."] },
       { h: "2. Look at the filters", p: ["Switch the unit off, lift the front panel and slide out the mesh filters. If you cannot see light through them, rinse with water, let them dry completely and refit. Clogged filters can cause weak airflow and ice on the coil."] },
@@ -66,9 +66,9 @@ export const posts: Post[] = [
     intro: "Different sources of water can leave very similar marks. Keeping notes for a week or two, with dated photos, gives whoever inspects the wall something better than a guess.",
     blocks: [
       { h: "It grows after rain", p: ["Patches on top floor ceilings, outer walls or around windows that darken after rainfall suggest water entering from outside. Check the roof, parapet, window seals and external cracks."] },
-      { h: "It stays wet in dry weather", p: ["A patch that never changes with the forecast, especially near a bathroom or kitchen, points towards plumbing. Watch the water tank level with all taps closed."] },
+      { h: "It stays wet in dry weather", p: ["A patch that never changes with the forecast, especially near a bathroom or kitchen, points towards plumbing. Watch the water tank level with all faucets closed."] },
       { h: "It rises from the floor", p: ["A tide line along the lower wall of a ground floor room, often with white salts, is typical of moisture drawn up from the ground or from a waterlogged bed outside."] },
-      { h: "It appears on cold mornings", p: ["Beads of water or black spotting on cold surfaces in winter, behind wardrobes or in shut rooms, are usually condensation. Ventilation and air movement matter more here than any coating."] },
+      { h: "It appears on cold mornings", p: ["Beads of water or black spotting on cold surfaces in winter, behind closets or in shut rooms, are usually condensation. Ventilation and air movement matter more here than any coating."] },
       { h: "What not to do", p: ["Do not seal, tile or panel over an unexplained patch. It hides the evidence and lets the damage continue. Fix the source, allow the wall to dry, then repair the finish."] },
     ],
   },
@@ -87,7 +87,7 @@ export const posts: Post[] = [
       { h: "If you smell gas", p: ["Do not light anything or operate electrical switches. Open doors and windows, turn off the gas supply if it is safe to reach and leave the area. Contact your gas utility's emergency line from outside."] },
       { h: "Ventilation is essential", p: ["A gas water heater needs air to burn and a clear route for exhaust. It should not be in a bathroom or a closed space. Carbon monoxide has no smell. Headache, dizziness or nausea near a running heater means get everyone into fresh air and seek medical help."] },
       { h: "Signs that need a technician", list: ["A yellow or unsteady flame", "Soot around the burner or flue", "Rumbling, banging or boiling sounds", "Water collecting beneath the tank", "A pressure relief valve that is missing or constantly discharging"] },
-      { h: "Electric water heaters", p: ["Check for a dedicated circuit and proper earthing. A tripping breaker, a tingle from a tap or a scorched plug means switch off at the board and call for help."] },
+      { h: "Electric water heaters", p: ["Check for a dedicated circuit and proper grounding. A tripping breaker, a tingle from a faucet or a scorched plug means switch off at the board and call for help."] },
       { h: "Scale and sediment", p: ["Mineral deposits reduce heating efficiency and can make the tank noisy. Ask about descaling or flushing as part of a service."] },
     ],
   },
@@ -104,7 +104,7 @@ export const posts: Post[] = [
     intro: "Peeling is paint losing its grip. The useful question is what came between the coating and the wall.",
     blocks: [
       { h: "Moisture behind the film", p: ["Water moving through masonry pushes paint off from behind and leaves salts. Until the source is fixed, no product will hold for long."] },
-      { h: "A chalky or dusty surface", p: ["Old distemper and weathered exterior paint can leave powder on your hand. New paint bonds to the powder, not the wall. Clean, scrape and use a suitable primer."] },
+      { h: "A chalky or dusty surface", p: ["Old chalking and weathered exterior paint can leave powder on your hand. New paint bonds to the powder, not the wall. Clean, scrape and use a suitable primer."] },
       { h: "Fresh plaster painted too soon", p: ["New plaster holds water and is alkaline. It needs to cure and dry, then receive a primer made for it. Follow the manufacturer's stated times."] },
       { h: "Incompatible or rushed coats", p: ["A water-based paint over a glossy oil-based one can slide off without sanding and a bonding primer. A second coat applied before the first has dried can wrinkle or blister."] },
       { h: "Before you accept a quote", list: ["Ask how damp will be checked", "Ask which primer and paint will be used", "Ask how many coats are included", "Ask what happens to loose paint and cracks"] },

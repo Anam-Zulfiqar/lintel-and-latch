@@ -246,3 +246,16 @@
   .preloader, .curtain { display: none; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
 }
+
+/* Demonstration disclosure and dialog */
+.demo-note { font-size: .875rem; opacity: .85; }
+.demo-note a { text-decoration: underline; text-underline-offset: 3px; }
+.demo-dialog { margin: auto; width: min(30rem, calc(100vw - 2rem)); padding: 2rem; border: 1px solid var(--color-ink); border-radius: 3px; background: var(--color-paper); color: var(--color-ink); }
+.demo-dialog::backdrop { background: rgb(0 0 0 / .6); }
+.demo-dialog h2 { font-family: var(--font-display); font-size: 1.75rem; margin-bottom: .75rem; }
+.demo-dialog p { margin-bottom: 1.5rem; }
+button.link, button.navlink { cursor: pointer; }
+.metrics { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: .95rem; }
+.metrics caption { text-align: left; font-weight: 600; margin-bottom: .5rem; }
+.metrics th, .metrics td { border-top: 1px solid rgb(0 0 0 / .18); padding: .6rem .75rem .6rem 0; text-align: left; vertical-align: top; }
+.table-scroll { overflow-x: auto; }

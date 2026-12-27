@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Plus } from "lucide-react";
 import { breadcrumbSchema } from "@/lib/seo";
+import { DemoNote } from "./DemoNote";
 import type { Photo } from "@/config/images";
 
 export function JsonLd({ data }: { data: object }) {
@@ -53,6 +54,7 @@ export function PageHead({ crumbs, title, intro, children }: { crumbs: { name: s
       <div className="pagehead-intro rise" style={{ animationDelay: ".15s" }}>
         <p className="lede">{intro}</p>
         {children}
+        <DemoNote className="mt-5" />
       </div>
     </div>
   );

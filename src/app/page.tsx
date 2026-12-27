@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { site, whatsappLink } from "@/config/site";
+import { site } from "@/config/site";
+import { ContactAction } from "@/components/Contact";
+import { DemoNote } from "@/components/DemoNote";
 import { services } from "@/content/services";
 import { areas } from "@/content/areas";
 import { posts } from "@/content/posts";
@@ -13,17 +15,17 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { PostCard } from "@/components/PostCard";
 
 export const metadata = pageMeta({
-  title: "Home Services Near You | Lintel & Latch",
+  title: "Home Services Concept: Repairs & Maintenance",
   description: site.description,
   path: "/",
-  keywords: ["home services near me", "home maintenance services"],
+  keywords: ["home repair services", "home maintenance services"],
 });
 
 const faqs = [
-  { q: "Which areas do you cover?", a: "The city centre, northern neighbourhoods, riverside streets and outer suburbs. If your address is elsewhere, ask and we will tell you whether we can attend." },
-  { q: "How do I get a quote?", a: "Send the form, call or message on WhatsApp with your area and a short description. Photos help. Some jobs need a visit before a price can be given." },
+  { q: "Which areas do you cover?", a: "The downtown, northern neighborhoods, riverside streets and outer suburbs. If your address is elsewhere, ask and we will tell you whether we can attend." },
+  { q: "How do I get a quote?", a: "In this concept, a homeowner sends the form, calls or messages with their area and a short description. This demonstration does not collect or answer requests." },
   { q: "Is there a charge for a site visit?", a: "Any visit or inspection charge is stated when the visit is booked, so you can decide before anyone sets out." },
-  { q: "Can one visit cover several jobs?", a: "Often, yes. List everything when you enquire so the right people and materials can be planned." },
+  { q: "Can one visit cover several jobs?", a: "Often, yes. List everything when you ask so the right people and materials can be planned." },
 ];
 
 export default function Home() {
@@ -40,8 +42,9 @@ export default function Home() {
             <p className="lede">Cooling, plumbing, electrics, paint, cleaning and damp treatment, with a written quote before work starts.</p>
             <div className="flex flex-wrap gap-3">
               <Link href="/contact#quote" className="btn btn-accent" data-magnetic>Request a quote</Link>
-              <a href={whatsappLink()} className="btn btn-line" data-magnetic>Message on WhatsApp</a>
+              <ContactAction kind="whatsapp" className="btn btn-line" data-magnetic>Message on WhatsApp</ContactAction>
             </div>
+              <DemoNote />
           </div>
         </div>
       </div>
@@ -70,7 +73,7 @@ export default function Home() {
         <dl className="figures">
           {[
             [services.length, "services, from roof to water tank"],
-            [areas.length, "neighbourhood zones across town"],
+            [areas.length, "neighborhood zones across town"],
             [1, "written quote to approve before work starts"],
             [0, "extra jobs carried out without your agreement"],
           ].map(([n, label]) => (
@@ -88,7 +91,7 @@ export default function Home() {
           <Art photo={photos.staircase} className="mt-10 aspect-[4/5] max-md:hidden" parallax />
         </div>
         <ol className="steps">
-          <li><div><h3>Tell us what you see</h3><p>A call, a message or the form. Your neighbourhood, the problem and a photo if you have one.</p></div></li>
+          <li><div><h3>Tell us what you see</h3><p>A call, a message or the form. Your neighborhood, the problem and a photo if you have one.</p></div></li>
           <li><div><h3>We diagnose</h3><p>Simple jobs can be priced from your description. Leaks, damp and electrical faults usually need a visit.</p></div></li>
           <li><div><h3>You get a written quote</h3><p>Scope, materials and price, so you can compare and decide without pressure.</p></div></li>
           <li><div><h3>Work and walk-through</h3><p>We do the agreed job, clear up, show you the result and note anything to watch.</p></div></li>

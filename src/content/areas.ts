@@ -13,18 +13,18 @@ export type Area = {
 
 export const areas: Area[] = [
   {
-    slug: "city-centre",
-    name: "City centre",
-    places: ["apartments", "older terraces", "flats above shops"],
-    title: "Home Services for City Centre Flats",
+    slug: "downtown",
+    name: "Downtown",
+    places: ["apartments", "older row houses", "apartments above stores"],
+    title: "Home Services for Downtown Apartments",
     metaDescription: "Repairs for central apartments and older buildings: damp checks, electrical faults and painting, planned around access rules.",
-    keyword: "home repairs city centre",
-    h1: "Home services in the city centre",
+    keyword: "home repairs downtown",
+    h1: "Home services in the downtown",
     intro: "Central homes mix older buildings with newer apartments. Access and what an earlier renovation covered up often shape the job.",
     body: [
       { title: "Older pipes and wiring", text: "Where a property has been altered in stages, old and new lines may be joined out of sight. Before adding a water heater or an AC, check what the circuit and pipe run were designed for." },
-      { title: "Shared buildings", text: "A leak may start in a neighbouring flat or a common riser. Tell your building manager early and note when the damp changes." },
-      { title: "Access and parking", text: "Tell us the floor, lift and parking arrangement, and any building rules on working hours or roof access." },
+      { title: "Shared buildings", text: "A leak may start in a neighboring apartment or a common riser. Tell your building manager early and note when the damp changes." },
+      { title: "Access and parking", text: "Tell us the floor, elevator and parking arrangement, and any building rules on working hours or roof access." },
     ],
     services: ["electrician", "house-painting", "plumbing"],
   },
@@ -39,8 +39,8 @@ export const areas: Area[] = [
     intro: "Family houses bring larger roofs, gardens and more people using water and power at once.",
     body: [
       { title: "Trees and gutters", text: "Leafy streets are pleasant and hard on roof outlets. Clear them before the wet season and again after leaf fall." },
-      { title: "Busy circuits", text: "Extensions and home offices add load to wiring planned for less. Labelled circuits make later faults quicker to find." },
-      { title: "Water pressure", text: "Note which taps lose pressure and at what time of day. It helps separate a pipe fault from high demand." },
+      { title: "Busy circuits", text: "Extensions and home offices add load to wiring planned for less. Labeled circuits make later faults quicker to find." },
+      { title: "Water pressure", text: "Note which faucets lose pressure and at what time of day. It helps separate a pipe fault from high demand." },
     ],
     services: ["waterproofing-seepage", "plumbing", "electrician"],
   },

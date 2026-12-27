@@ -1,12 +1,13 @@
-import { site, whatsappLink } from "@/config/site";
+import { site } from "@/config/site";
+import { ContactAction } from "@/components/Contact";
 import { photos } from "@/config/images";
-import { businessId, absoluteUrl, pageMeta } from "@/lib/seo";
-import { JsonLd, PageHead } from "@/components/ui";
+import { pageMeta } from "@/lib/seo";
+import { PageHead } from "@/components/ui";
 import { QuoteForm } from "@/components/QuoteForm";
 
 export const metadata = pageMeta({
-  title: "Contact Us for a Home Service Quote",
-  description: "Request a home service quote by form, phone or WhatsApp. Open Monday to Saturday, 9am to 7pm.",
+  title: "Home Service Quote Form Demo",
+  description: "A demonstration quote form and contact buttons for a fictional home services business. Nothing is sent or stored.",
   path: "/contact",
   photo: photos.hallway,
   keywords: ["home services quote"],
@@ -15,24 +16,22 @@ export const metadata = pageMeta({
 export default function Contact() {
   return (
     <>
-      <PageHead crumbs={[{ name: "Contact", path: "/contact" }]} title="Tell us what needs fixing" intro="Your neighbourhood, a short description and a photo on WhatsApp are usually enough to begin." />
+      <PageHead crumbs={[{ name: "Contact", path: "/contact" }]} title="How a quote request works" intro="A neighborhood, a short description and a photo are usually enough to begin. This page does not send anything." />
       <section id="quote" className="dark pt-16">
         <div className="wrap split">
           <div className="pb-16">
             <h2 className="sr-only">Contact details</h2>
-            <dl className="space-y-7">
-              <div><dt className="opacity-70">Phone</dt><dd className="font-display text-4xl font-bold"><a href={`tel:${site.phone.tel}`}>{site.phone.display}</a></dd></div>
-              <div><dt className="opacity-70">WhatsApp</dt><dd><a className="link" href={whatsappLink()}>Start a chat</a></dd></div>
-              <div><dt className="opacity-70">Email</dt><dd><a className="link" href={`mailto:${site.email}`}>{site.email}</a></dd></div>
-              <div><dt className="opacity-70">Office</dt><dd>{site.address.street}, {site.address.city} {site.address.postalCode}</dd></div>
-              <div><dt className="opacity-70">Hours</dt><dd>{site.hours.display}</dd></div>
-            </dl>
-            <p className="mt-10 max-w-[34ch] border-t border-paper/25 pt-5">For a gas smell, fire or live electrical danger, do not wait for a form reply. Get out safely and contact the emergency service or utility.</p>
+            <p className="lede max-w-[36ch]">This concept business has no phone line, inbox or office. The buttons and form show how contact would work on a client website.</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <ContactAction kind="call" className="btn btn-line">Call</ContactAction>
+              <ContactAction kind="whatsapp" className="btn btn-line">WhatsApp</ContactAction>
+            </div>
+            <p className="mt-8">Example hours: {site.hoursExample}.</p>
+            <p className="mt-10 max-w-[34ch] border-t border-paper/25 pt-5">This site cannot receive requests. For a gas smell, fire or electrical danger, get out safely and call 911 or your utility.</p>
           </div>
           <QuoteForm />
         </div>
       </section>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "ContactPage", url: absoluteUrl("/contact"), about: { "@id": businessId } }} />
     </>
   );
 }

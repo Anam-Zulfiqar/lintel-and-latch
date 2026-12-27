@@ -7,10 +7,10 @@ import { posts } from "../src/content/posts.ts";
 const brand = " | Lintel & Latch";
 const full = (t) => (t.includes("Lintel & Latch") ? t : t + brand);
 const fixed = [
-  ["/", "home services near me", "home maintenance services", "Commercial", "Home Services Near You | Lintel & Latch"],
+  ["/", "home repair services", "home maintenance services", "Commercial", "Home Services Concept: Repairs & Maintenance"],
   ["/about", "home maintenance company", "", "Navigational / trust", "About Our Home Maintenance Approach"],
   ["/services", "home maintenance services", "handyman services", "Commercial", "Home Maintenance and Repair Services"],
-  ["/service-areas", "home services in my area", "local home maintenance", "Commercial", "Service Areas and Neighbourhoods"],
+  ["/service-areas", "home services in my area", "local home maintenance", "Commercial", "Service Areas and Neighborhoods"],
   ["/blog", "home maintenance tips", "", "Informational", "Home Maintenance Guides for Homeowners"],
   ["/contact", "home services quote", "", "Transactional", "Contact Us for a Home Service Quote"],
   ["/privacy-policy", "none (not a search target)", "", "Legal", "Privacy Policy"],
@@ -23,7 +23,7 @@ const rows = [
 ];
 writeFileSync(new URL("../docs/keyword-map.md", import.meta.url), `# Keyword map
 
-One primary phrase per page. These are **hypotheses chosen from the subject matter**. No search volume or difficulty data was used. Add the client's real town or city to these phrases, titles and headings once known; check them in Google Keyword Planner and Search Console before relying on them.
+One primary phrase per page. These are **hypotheses chosen from the subject matter**. No search volume or difficulty data was used. Add a real client's town or city to these phrases, titles and headings once known; check them in Google Keyword Planner and Search Console before relying on them.
 
 | Page | Primary keyword | Secondary | Intent | Title tag |
 |---|---|---|---|---|

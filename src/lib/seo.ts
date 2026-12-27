@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { site } from "@/config/site";
 import { photos, socialImage, type Photo } from "@/config/images";
-import { areas } from "@/content/areas";
 
 export function pageMeta(o: {
   title: string;
@@ -14,7 +13,7 @@ export function pageMeta(o: {
 }): Metadata {
   const photo = o.photo ?? photos.hero;
   const image = socialImage(photo);
-  const full = o.title.includes(site.name) ? o.title : `${o.title} | ${site.name}`;
+  const full = `${o.title} | ${site.name}`;
   return {
     title: { absolute: full },
     description: o.description,
@@ -35,45 +34,14 @@ export function pageMeta(o: {
 }
 
 const abs = (path: string) => `${site.url}${path === "/" ? "" : path}`;
-export const businessId = `${site.url}/#business`;
-
-export function businessSchema() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "@id": businessId,
-    name: site.name,
-    description: `${site.description} Fictional business created for demonstration.`,
-    url: site.url,
-    image: socialImage(photos.hero),
-    telephone: site.phone.tel,
-    email: site.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: site.address.street,
-      addressLocality: site.address.city,
-      addressRegion: site.address.region,
-      postalCode: site.address.postalCode,
-      ...(site.address.country ? { addressCountry: site.address.country } : {}),
-    },
-    areaServed: areas.map((a) => ({ "@type": "Place", name: a.name })),
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: site.hours.days,
-      opens: site.hours.opens,
-      closes: site.hours.closes,
-    },
-  };
-}
-
 export const websiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": `${site.url}/#website`,
   url: site.url,
   name: site.name,
-  inLanguage: "en",
-  publisher: { "@id": businessId },
+  description: site.disclosure,
+  inLanguage: "en-US",
 });
 
 export const breadcrumbSchema = (items: { name: string; path: string }[]) => ({

@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { site, whatsappLink } from "@/config/site";
+import { site } from "@/config/site";
+import { ContactAction } from "@/components/Contact";
 import { services, getService } from "@/content/services";
 import { areas } from "@/content/areas";
 import { getPost } from "@/content/posts";
-import { absoluteUrl, businessId, faqSchema, pageMeta } from "@/lib/seo";
+import { faqSchema, pageMeta } from "@/lib/seo";
 import { Art, Faqs, JsonLd, PageHead } from "@/components/ui";
 import { QuoteForm } from "@/components/QuoteForm";
 import { servicePhoto } from "@/config/images";
@@ -28,7 +29,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <PageHead crumbs={[{ name: "Services", path: "/services" }, { name: s.name, path }]} title={s.h1} intro={s.intro}>
         <div className="flex flex-wrap gap-3">
           <a href="#enquire" className="btn btn-dark" data-magnetic>Ask about this service</a>
-          <a href={whatsappLink(`Hello, I need help with ${s.name.toLowerCase()}.`)} className="btn btn-line" data-magnetic>Message on WhatsApp</a>
+          <ContactAction kind="whatsapp" message={`Hello, I need help with ${s.name.toLowerCase()}.`} className="btn btn-line" data-magnetic>Message on WhatsApp</ContactAction>
         </div>
       </PageHead>
       <Art photo={servicePhoto[s.slug]} className="banner" parallax mask={false} priority sizes="100vw" />
@@ -71,17 +72,17 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <div className="wrap split">
           <div className="pb-16">
             <h2 className="display h-sec">Prefer to talk?</h2>
-            <p className="lede mt-5">Call <a className="link" href={`tel:${site.phone.tel}`}>{site.phone.display}</a>, {site.hours.display}.</p>
+            <p className="lede mt-5">A client website would show a phone number here. This demo has none.</p>
+            <ContactAction kind="call" className="btn btn-line mt-6">Call</ContactAction>
             <h3 className="mt-12 mb-3 text-2xl">Useful reading</h3>
             <ul className="space-y-2">{s.related.map((r) => <li key={r}><Link className="link" href={`/blog/${r}`}>{getPost(r)!.title}</Link></li>)}</ul>
-            <h3 className="mt-10 mb-3 text-2xl">Areas served</h3>
+            <h3 className="mt-10 mb-3 text-2xl">Example areas</h3>
             <ul className="space-y-2">{areas.map((a) => <li key={a.slug}><Link className="link" href={`/service-areas/${a.slug}`}>{a.name}</Link></li>)}</ul>
           </div>
-          <QuoteForm service={s.slug} heading={`Enquire about ${s.name.toLowerCase()}`} />
+          <QuoteForm service={s.slug} heading={`Ask about ${s.name.toLowerCase()}`} />
         </div>
       </section>
 
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: s.name, serviceType: s.name, description: s.metaDescription, url: absoluteUrl(path), provider: { "@id": businessId }, areaServed: areas.map((a) => ({ "@type": "Place", name: a.name })) }} />
       <JsonLd data={faqSchema(s.faqs)} />
     </>
   );

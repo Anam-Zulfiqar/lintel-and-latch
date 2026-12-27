@@ -3,7 +3,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
-import { nav, site, whatsappLink } from "@/config/site";
+import { nav, site } from "@/config/site";
+import { ContactAction } from "./Contact";
 import { Mark } from "./icons";
 
 export function Header() {
@@ -61,7 +62,7 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <a href={`tel:${site.phone.tel}`} className="iconbtn" aria-label={`Call ${site.phone.display}`}><Phone size={18} /></a>
+          <ContactAction kind="call" className="iconbtn" aria-label="Call"><Phone size={18} /></ContactAction>
           <Link href="/contact#quote" className="btn btn-accent hidden sm:inline-flex" data-magnetic>Request a quote</Link>
           <button ref={toggle} type="button" className="iconbtn lg:!hidden" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
             {open ? <X size={20} /> : <Menu size={20} />}
@@ -77,7 +78,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <p>{site.hours.display}<br /><a href={whatsappLink()}>Message us on WhatsApp</a></p>
+        <p>Demonstration project.<br /><Link href="/project" onClick={() => setOpen(false)}>About this demo</Link></p>
       </div>
     </>
   );

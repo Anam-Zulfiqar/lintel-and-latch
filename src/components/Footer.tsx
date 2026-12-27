@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { site, whatsappLink } from "@/config/site";
+import { site } from "@/config/site";
+import { ContactAction } from "./Contact";
 import { services } from "@/content/services";
 import { areas } from "@/content/areas";
 
@@ -10,7 +11,7 @@ export function Footer() {
         <p className="footer-lead">Something at home needs looking at?</p>
         <div className="flex flex-wrap gap-3">
           <Link href="/contact#quote" className="btn btn-accent" data-magnetic>Request a quote</Link>
-          <a href={whatsappLink()} className="btn btn-line" data-magnetic>Message on WhatsApp</a>
+          <ContactAction kind="whatsapp" className="btn btn-line" data-magnetic>Message on WhatsApp</ContactAction>
         </div>
         <div className="footer-cols">
           <div>
@@ -31,19 +32,15 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h2>Reach us</h2>
-            <address>
-              <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a><br />
-              <a href={`mailto:${site.email}`}>{site.email}</a><br />
-              {site.address.street}, {site.address.city}<br />
-              {site.hours.display}
-            </address>
+            <h2>This demo</h2>
+            <p>A concept business with no address or phone line. Example hours: {site.hoursExample}.</p>
+            <ul><li><Link href="/project">About this project</Link></li></ul>
           </div>
         </div>
         <p className="wordmark" aria-hidden="true">{site.name}</p>
         <div className="footer-base">
           <span>© {new Date().getFullYear()} {site.name}. Some photography via <a className="underline" href="https://unsplash.com">Unsplash</a>.</span>
-          {site.isDemo && <span>Demonstration website. The business and its contact details are fictional.</span>}
+          {site.isDemo && <span>{site.disclosure}</span>}
         </div>
       </div>
     </footer>

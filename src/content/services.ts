@@ -22,8 +22,8 @@ export const services: Service[] = [
     name: "AC servicing and repair",
     room: "Bedroom",
     teaser: "Cleaning, fault finding and installation for split and inverter units.",
-    h1: "AC servicing and repair near you",
-    title: "AC Service & Repair Near You",
+    h1: "AC servicing and repair",
+    title: "AC Service & Repair",
     metaDescription:
       "Split and inverter AC cleaning, leak checks, repairs and installation for your home. Written quote before any part is replaced.",
     keywords: {
@@ -43,10 +43,10 @@ export const services: Service[] = [
       { title: "Indoor unit", body: "Filters washed, evaporator coil and blower cleaned, drain tray and pipe flushed." },
       { title: "Outdoor unit", body: "Condenser coil cleared of dust, fan and mounting brackets checked." },
       { title: "Electrical checks", body: "Terminals, capacitor and running current inspected for signs of strain." },
-      { title: "Cooling test", body: "Supply air temperature and pressure checked so a gas top-up is only suggested when the reading calls for it." },
+      { title: "Cooling test", body: "Supply air temperature and pressure checked so a refrigerant top-up is only suggested when the reading calls for it." },
     ],
     note: {
-      title: "About gas refills",
+      title: "About refrigerant recharges",
       body: "An air conditioner does not use up refrigerant in normal operation. If the level is low, there is a leak. We look for it and quote the repair, because refilling alone only postpones the same problem.",
     },
     faqs: [
@@ -61,27 +61,27 @@ export const services: Service[] = [
     name: "Plumbing",
     room: "Bathroom and tank",
     teaser: "Leaks, pumps, tanks, water heaters and blocked drains.",
-    h1: "Plumbers for homes near you",
+    h1: "Plumbers for homes",
     title: "Plumber for Leaks, Pumps & Drains",
     metaDescription:
-      "Leak tracing, water motor and tank problems, water heater connections and blocked drains. Clear diagnosis and a written quote.",
+      "Leak tracing, well pump and tank problems, water heater connections and blocked drains. Clear diagnosis and a written quote.",
     keywords: {
       primary: "plumber near me",
       secondary: ["water leak repair", "water pump repair", "blocked drain"],
       intent: "Transactional",
     },
     intro:
-      "A damp ceiling and a dry tap can both start several metres from where you notice them. We trace the run of the water first, so the tile that gets lifted is the right one.",
+      "A damp ceiling and a dry faucet can both start several feet from where you notice them. We trace the run of the water first, so the tile that gets lifted is the right one.",
     signs: [
       "The water pump runs longer than usual or starts on its own",
       "The water tank empties overnight",
-      "Pressure has dropped at upstairs taps",
+      "Pressure has dropped at upstairs faucets",
       "A drain gurgles or water stands on the bathroom floor",
     ],
     includes: [
       { title: "Leak tracing", body: "Fixtures, tank overflow and supply lines isolated one at a time to narrow the source." },
       { title: "Water and pressure pumps", body: "Suction line, foot valve, seals and wiring checked before recommending replacement." },
-      { title: "Fixtures and fittings", body: "Mixers, commodes, flush tanks and shower sets repaired or fitted." },
+      { title: "Fixtures and fittings", body: "Mixers, toilets, cisterns and shower sets repaired or fitted." },
       { title: "Drainage", body: "Blockages cleared mechanically, with advice on the cause when it keeps returning." },
     ],
     note: {
@@ -100,10 +100,10 @@ export const services: Service[] = [
     name: "Electrical work",
     room: "Kitchen and board",
     teaser: "Fault finding, distribution boards, lighting and backup wiring.",
-    h1: "Home electricians near you",
+    h1: "Home electricians",
     title: "Electrician for Home Electrical Faults",
     metaDescription:
-      "Tripping breakers, distribution boards, earthing, lighting and backup power wiring. Faults diagnosed before parts are quoted.",
+      "Tripping breakers, distribution boards, grounding, lighting and backup power wiring. Faults diagnosed before parts are quoted.",
     keywords: {
       primary: "electrician near me",
       secondary: ["home wiring repair", "backup power wiring", "breaker keeps tripping"],
@@ -115,21 +115,21 @@ export const services: Service[] = [
       "A breaker trips when the AC, iron or water heater is on",
       "Sockets or switches feel warm or show brown marks",
       "Lights flicker when a large appliance starts",
-      "Taps or appliance bodies give a tingle",
+      "Faucets or appliance bodies give a tingle",
     ],
     includes: [
       { title: "Fault finding", body: "Circuits separated and tested to locate shorts, overloads and damaged insulation." },
-      { title: "Distribution boards", body: "Loose connections, breaker sizing and labelling checked; residual current protection advised where missing." },
+      { title: "Distribution boards", body: "Loose connections, breaker sizing and labeling checked; GFCI protection advised where missing." },
       { title: "Lighting and fans", body: "Fittings, dimmers, ceiling fans and outdoor lights installed or repaired." },
       { title: "Backup power wiring", body: "Battery backup and inverter circuits separated so heavy loads do not drain the battery." },
     ],
     note: {
       title: "Stop and switch off",
-      body: "If you smell burning, see sparks or feel a shock from a tap or appliance, turn off the main breaker if you can reach it safely and do not touch the affected item. Call an electrician before switching it back on.",
+      body: "If you smell burning, see sparks or feel a shock from a faucet or appliance, turn off the main breaker if you can reach it safely and do not touch the affected item. Call an electrician before switching it back on.",
     },
     faqs: [
       { q: "Why does my breaker trip only in summer?", a: "Summer adds air conditioners and long fan hours to the same wiring. A circuit that was adequate in March can be overloaded in June. The fix may be moving a load to its own circuit." },
-      { q: "Do you check earthing?", a: "Yes. We check continuity to earth at the board and key points. A tingle from a metal body is a reason to test earthing promptly." },
+      { q: "Do you check grounding?", a: "Yes. We check continuity to ground at the board and key points. A tingle from a metal body is a reason to test grounding promptly." },
       { q: "Do you install solar panels?", a: "No. We handle household wiring, including circuits that a solar installer may ask you to prepare." },
     ],
     related: ["ac-not-cooling-checks", "roof-checklist-before-heavy-rain"],
@@ -153,7 +153,7 @@ export const services: Service[] = [
     signs: [
       "Paint bubbles or peels near the floor or ceiling",
       "White powdery patches keep returning",
-      "Exterior colour has faded unevenly after the wet season",
+      "Exterior color has faded unevenly after the wet season",
       "Hairline cracks run across plaster",
     ],
     includes: [
@@ -192,23 +192,23 @@ export const services: Service[] = [
     signs: [
       "You are moving into or out of a house",
       "Construction or painting has just finished",
-      "Taps and shower heads are crusted with scale",
+      "Faucets and shower heads are crusted with scale",
       "Tank water looks cloudy or leaves residue",
     ],
     includes: [
-      { title: "Kitchen", body: "Cabinet exteriors, hob, hood filters, tiles and sink degreased." },
+      { title: "Kitchen", body: "Cabinet exteriors, cooktop, hood filters, tiles and sink degreased." },
       { title: "Bathrooms", body: "Scale removed from fittings, tiles and grout scrubbed, drains cleared of hair and residue." },
       { title: "Upholstery and carpets", body: "Fabric type checked and a patch tested before washing or extraction." },
       { title: "Water tanks", body: "Tank drained, sediment removed, surfaces scrubbed and rinsed before refilling." },
     ],
     note: {
       title: "Marble needs care",
-      body: "Acidic descalers etch marble, a popular surface for floors and counters. Point out marble, granite and wooden surfaces before work starts so suitable products are used.",
+      body: "Acidic descalers etch marble, a common surface for floors and counters. Point out marble, granite and wooden surfaces before work starts so suitable products are used.",
     },
     faqs: [
       { q: "How long does a deep clean take?", a: "It depends on the size and condition of the house and how much furniture is in place. The quote gives an estimate of team size and hours." },
-      { q: "Do I need to provide water and electricity?", a: "Yes. Tell us in advance about water shortages or scheduled power cuts so the visit can be planned around them." },
-      { q: "How soon can we use a washed carpet?", a: "Only once it is fully dry. Drying time varies with pile thickness, weather and airflow, and is slower during the rainy season." },
+      { q: "Do I need to provide water and electricity?", a: "Yes. Tell us in advance about water shortages or scheduled power outages so the visit can be planned around them." },
+      { q: "How soon can we use a washed carpet?", a: "Only once it is fully dry. Drying time varies with pile thickness, weather and airflow, and is slower during the storm season." },
     ],
     related: ["why-paint-peels", "roof-checklist-before-heavy-rain"],
   },
@@ -217,7 +217,7 @@ export const services: Service[] = [
     name: "Seepage and waterproofing",
     room: "Roof",
     teaser: "Roof, wall and bathroom seepage traced and treated.",
-    h1: "Roof waterproofing and seepage treatment near you",
+    h1: "Roof waterproofing and seepage treatment",
     title: "Roof Waterproofing & Damp Treatment",
     metaDescription:
       "Roof heat and waterproofing, damp wall diagnosis and bathroom seepage treatment. We identify the source before quoting.",
@@ -245,7 +245,7 @@ export const services: Service[] = [
       body: "If water comes from plumbing, sealing the wall traps it inside. Ask any contractor what they believe the source is, and how they checked.",
     },
     faqs: [
-      { q: "Can waterproofing be done during the rainy season?", a: "Emergency patching can, but most coatings need a dry surface and dry weather to cure. Full treatment is better scheduled before the rains." },
+      { q: "Can waterproofing be done during the storm season?", a: "Emergency patching can, but most coatings need a dry surface and dry weather to cure. Full treatment is better scheduled before the storms." },
       { q: "Will a damp wall dry immediately after repair?", a: "No. Masonry can take weeks to dry. Repainting too early traps moisture and the finish fails again." },
       { q: "Does roof treatment also reduce heat?", a: "Some systems include a reflective or insulating layer that lowers heat gain on the top floor. The quote should say whether yours does." },
     ],
